@@ -60,7 +60,8 @@ fun FancyTextApp(viewModel: FancyTextViewModel) {
     val favorites by viewModel.favorites.collectAsState()
     val context = LocalContext.current
     var selectedTab by rememberSaveable { mutableStateOf(0) }
-    var darkTheme by rememberSaveable { mutableStateOf(isSystemInDarkTheme()) }
+    val systemDarkTheme = isSystemInDarkTheme()
+    var darkTheme by rememberSaveable { mutableStateOf(systemDarkTheme) }
 
     FancyTextTheme(darkTheme = darkTheme) {
         Surface(modifier = Modifier.fillMaxSize()) {
