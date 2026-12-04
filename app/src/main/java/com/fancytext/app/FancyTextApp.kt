@@ -68,7 +68,7 @@ fun FancyTextApp(viewModel: FancyTextViewModel) {
                 contentWindowInsets = WindowInsets.systemBars,
                 topBar = {
                     TopAppBar(
-                        title = { Text("Fancy Text Generator") },
+                        title = { Text("Stylo") },
                         colors = TopAppBarDefaults.topAppBarColors(
                             containerColor = MaterialTheme.colorScheme.surface
                         ),

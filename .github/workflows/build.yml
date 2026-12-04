@@ -1,4 +1,4 @@
-name: Build APK and AAB
+﻿name: Build APK and AAB
 
 on:
   push:
@@ -27,9 +27,6 @@ jobs:
         with:
           gradle-version: '8.11.1'
 
-      - name: Set up Android SDK
-        uses: android-actions/setup-android@v3
-
       - name: Install Android 16 SDK
         run: sdkmanager "platforms;android-36" "build-tools;36.0.0"
 
@@ -39,13 +36,13 @@ jobs:
       - name: Upload debug APK
         uses: actions/upload-artifact@v4
         with:
-          name: fancy-text-debug-apk
+          name: stylo-debug-apk
           path: app/build/outputs/apk/debug/*.apk
           if-no-files-found: error
 
       - name: Upload release AAB
         uses: actions/upload-artifact@v4
         with:
-          name: fancy-text-release-aab
+          name: stylo-release-aab
           path: app/build/outputs/bundle/release/*.aab
           if-no-files-found: error

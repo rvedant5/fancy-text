@@ -19,5 +19,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "FancyText"
+rootProject.name = "Stylo"
 include(":app")

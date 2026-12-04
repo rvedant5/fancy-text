@@ -1,8 +1,8 @@
-# Privacy Policy for Fancy Text Generator
+﻿# Privacy Policy for Stylo: Stylish Text Fonts
 
 Last updated: December 4, 2026
 
-Fancy Text Generator is an offline text styling app. This policy explains what the app does and does not do with your information.
+Stylo: Stylish Text Fonts is an offline text styling app. This policy explains what the app does and does not do with your information.
 
 ## Information we collect
 
@@ -22,7 +22,7 @@ Favorite styles are saved locally on your device using Android DataStore. They a
 
 ## Text received from other apps
 
-If you select text in another app and choose Fancy Text Generator from the text-selection menu, or share text to Fancy Text Generator from the Android share sheet, that text is used only inside the app to generate styles. It is not transmitted.
+If you select text in another app and choose Stylo from the text-selection menu, or share text to Stylo from the Android share sheet, that text is used only inside the app to generate styles. It is not transmitted.
 
 ## Children's privacy
 
